@@ -5,6 +5,7 @@ export const modules = [
  {id:'fraudlens',name:'FraudLens AI',sector:'FINTECH',icon:'activity',color:'#f7b86a',desc:'Review unusual digital transaction patterns.',detail:'Evaluate synthetic payment events and review explainable risk signals.',action:'Review transactions',metric:'Transaction review'},
  {id:'securehealth',name:'SecureHealth AI',sector:'HEALTHCARE',icon:'heart',color:'#f29cbd',desc:'Monitor unusual access to health information.',detail:'Review synthetic access events against an illustrative role policy without patient content.',action:'Review access logs',metric:'Access policy checks'},
  {id:'trustcart',name:'TrustCart AI',sector:'RETAIL',icon:'cart',color:'#a8dc78',desc:'Identify suspicious online shopping offers.',detail:'Examine listing warning signs and create a private fictional report.',action:'Check a listing',metric:'Listing risk review'},
+ {id:'bankrescue',name:'BankRescue AI',sector:'FINTECH',icon:'building',color:'#6999db',desc:'Simulate banking incidents and plan resilient recovery.',detail:'Explore a fictional banking digital twin, assess risk, simulate disruptions and review dependency-aware recovery recommendations.',action:'Open resilience lab',metric:'Banking resilience simulation'},
 ] as const;
 export type ModuleId=typeof modules[number]['id'];
 export type Screen=ModuleId|'home'|'dashboard'|'activity'|'about';
