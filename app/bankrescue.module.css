@@ -47,3 +47,17 @@
 .footer svg { flex-shrink:0; }
 @media(max-width:1200px) { .twinLayout { grid-template-columns:minmax(0,1fr); } }
 @media(max-width:580px) { .hero { grid-template-columns:1fr; padding:22px; } .heroArt { display:none; } .tabs { flex-wrap:nowrap; overflow-x:auto; } .tabs button { flex-shrink:0; } }
+.hero { background: linear-gradient(115deg,#18364e,#284f66); }
+.ring { position: relative; }
+.ring::after { content: ''; position: absolute; inset: -8px; border: 1px dashed #91adc4; border-radius: 50%; animation: orbit 28s linear infinite; }
+@keyframes orbit { to { transform: rotate(360deg); } }
+.affectedEdge { stroke-dasharray: 7 5; animation: dependencyFlow 1.5s linear infinite; }
+@keyframes dependencyFlow { to { stroke-dashoffset: -24; } }
+.affectedNode rect { animation: nodeReveal .65s ease-out; }
+@keyframes nodeReveal { from { opacity: .45; } to { opacity: 1; } }
+.step { animation: revealStep .35s ease-out both; }
+@keyframes revealStep { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.riskTrack i { transition: width .5s ease; }
+.scenarios button { transition: border-color .2s,background .2s; }
+.scenarios button:hover { border-color: #91adc4; background: #f6f9fc; }
+@media (prefers-reduced-motion: reduce) { .ring::after,.affectedEdge,.affectedNode rect,.step { animation: none; } .riskTrack i { transition: none; } }
